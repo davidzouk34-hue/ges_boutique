@@ -197,10 +197,6 @@ Ce projet a été réalisé dans le cadre d'un mini-projet de développement web
 
 ---
 
-## 📄 Licence
-
-Projet académique réalisé à des fins pédagogiques.
-
 ---
 
 # Merci d'utiliser Boutique De Ali.
